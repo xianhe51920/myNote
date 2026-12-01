@@ -2,6 +2,7 @@ package website.fairycrane.service.impl;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
+import website.fairycrane.anno.OperateLog;
 import website.fairycrane.mapper.DeptMapper;
 import website.fairycrane.pojo.Dept;
 import website.fairycrane.service.DeptService;
@@ -25,12 +26,14 @@ public class DeptServiceImpl implements DeptService {
 
     // 删除部门
     @Override
+    @OperateLog
     public void deleteById(int id) {
         deptMapper.deleteById(id);
     }
 
     // 添加部门
     @Override
+    @OperateLog
     public void add(Dept dept) {
         // 更新信息
         dept.setCreateTime(LocalDateTime.now());
@@ -47,6 +50,7 @@ public class DeptServiceImpl implements DeptService {
 
     // 修改部门信息
     @Override
+    @OperateLog
     public void update(Dept dept) {
         dept.setUpdateTime(LocalDateTime.now());
         deptMapper.update(dept);

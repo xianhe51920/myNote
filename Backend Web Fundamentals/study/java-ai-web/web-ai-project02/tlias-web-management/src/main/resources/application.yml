@@ -37,6 +37,13 @@ aliyun:
     bucketName: fairycrane-java-oss-learn
     region: cn-chengdu
 
+#jwt令牌配置
+jwt:
+  # 签名密钥，HS256 要求至少 32 字节；生产环境建议改为环境变量注入
+  secret: itheima-tlias-secret-key-0123456789abcd
+  # 令牌有效期（毫秒），这里为 12 小时
+  expire: 43200000
+
 
 
 

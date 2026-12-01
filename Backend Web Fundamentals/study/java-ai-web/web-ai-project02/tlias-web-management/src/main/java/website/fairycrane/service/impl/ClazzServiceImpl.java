@@ -4,6 +4,7 @@ import com.github.pagehelper.Page;
 import com.github.pagehelper.PageHelper;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
+import website.fairycrane.anno.OperateLog;
 import website.fairycrane.mapper.ClazzMapper;
 import website.fairycrane.pojo.Clazz;
 import website.fairycrane.pojo.ClazzQueryParam;
@@ -30,12 +31,14 @@ public class ClazzServiceImpl implements ClazzService {
 
     // 根据id删除班级
     @Override
+    @OperateLog
     public void deleteById(Integer id) {
         clazzMapper.deleteById(id);
     }
 
     //添加班级
     @Override
+    @OperateLog
     public void addClazz(Clazz clazz) {
         clazz.setCreateTime(LocalDateTime.now());
         clazz.setUpdateTime(LocalDateTime.now());
@@ -50,6 +53,7 @@ public class ClazzServiceImpl implements ClazzService {
 
     // 修改班级信息
     @Override
+    @OperateLog
     public void updateClazz(Clazz clazz) {
         clazz.setUpdateTime(LocalDateTime.now());
         clazzMapper.updateClazz(clazz);

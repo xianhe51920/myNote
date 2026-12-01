@@ -4,6 +4,7 @@ import com.github.pagehelper.Page;
 import com.github.pagehelper.PageHelper;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
+import website.fairycrane.anno.OperateLog;
 import website.fairycrane.mapper.StudentMapper;
 import website.fairycrane.pojo.PageResult;
 import website.fairycrane.pojo.Student;
@@ -30,12 +31,14 @@ public class StudentServiceImpl implements StudentService {
 
     // 根据id删除学员
     @Override
+    @OperateLog
     public void deleteStudentsById(List<Integer> ids) {
         studentMapper.deleteStudentById(ids);
     }
 
     // 添加学员
     @Override
+    @OperateLog
     public void addStudent(Student student) {
         student.setCreateTime(LocalDateTime.now());
         student.setUpdateTime(LocalDateTime.now());
@@ -49,6 +52,7 @@ public class StudentServiceImpl implements StudentService {
     }
 
     @Override
+    @OperateLog
     public void updateStudent(Student student) {
         student.setUpdateTime(LocalDateTime.now());
         studentMapper.updateStudent(student);
@@ -56,6 +60,7 @@ public class StudentServiceImpl implements StudentService {
 
     // 违纪处理
     @Override
+    @OperateLog
     public void violate(Integer id, Integer score) {
         studentMapper.violate(id,score);
     }

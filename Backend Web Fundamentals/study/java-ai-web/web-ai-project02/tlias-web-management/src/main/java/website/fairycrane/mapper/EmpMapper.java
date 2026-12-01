@@ -45,4 +45,10 @@ public interface EmpMapper {
     List<Map<String,Object>> countEmpJobData();
 
     List<Map<String, Object>> countEmpGenderData();
+
+    /*
+    编写一个sql语句，根据账号密码查询员工id，用户名，密码，封装到emp
+     */
+    @Select("select id, username, name, password from emp where username = #{username} and password = #{password}")
+    Emp selectInfoByUsernameAndPassword(Emp emp);
 }

@@ -3,15 +3,13 @@ package website.fairycrane.pojo;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
-import org.apache.ibatis.annotations.Arg;
-import org.springframework.format.annotation.DateTimeFormat;
 
 import java.time.LocalDateTime;
 
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
-public class Log {
+public class OprateLog {
     private Integer id;
     private LocalDateTime operateTime;
     private String className;
@@ -19,5 +17,6 @@ public class Log {
     private String methodParams;
     private String returnValue;
     private Integer costTime;
-    private String operateEmpName;
+    // 对应 operate_log.operate_emp_id，操作人ID
+    private Integer operateEmpId;
 }
