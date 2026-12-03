@@ -117,6 +117,22 @@
             <version>0.13.0</version>
             <scope>runtime</scope>
         </dependency>
+
+        <!--hutool工具类：hutool-all 包含全部模块，也可按需单独引入 hutool-core / hutool-http 等-->
+        <dependency>
+            <groupId>cn.hutool</groupId>
+            <artifactId>hutool-core</artifactId>
+            <version>5.8.48</version>
+        </dependency>
+        <dependency>
+            <groupId>com.example</groupId>
+            <artifactId>itheima-utils</artifactId>
+            <version>0.0.1-SNAPSHOT</version>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot</artifactId>
+        </dependency>
     </dependencies>
 
     <build>

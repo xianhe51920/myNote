@@ -13,7 +13,6 @@ import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
 import java.util.UUID;
 
-@Component
 public class AliyunOSSOperator {
 
     // 方式一
@@ -24,8 +23,11 @@ public class AliyunOSSOperator {
 //    @Value("${aliyun.oss.region}")
 //    private String region;
     // 方式二
-    @Autowired
-    private AliyunOSSProperties aliyunOSSProperties;
+    private final AliyunOSSProperties aliyunOSSProperties;
+
+    public AliyunOSSOperator (AliyunOSSProperties aliyunOSSProperties){
+        this.aliyunOSSProperties = aliyunOSSProperties;
+    }
 
 
     // 添加文件
