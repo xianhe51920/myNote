@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" role="img" aria-labelledby="title desc">
+<title id="title">容器数据：可写层、命名卷与目录挂载</title><desc id="desc">容器生命周期与业务数据生命周期应分开管理</desc>
+<rect x="0" y="0" width="1000" height="470" fill="#E8EFF5"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#346E9D"/></marker></defs>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#243E56">
+<text x="30" y="47" font-size="27" fill="#243E56" text-anchor="start" font-weight="700">容器数据：可写层、命名卷与目录挂载</text>
+<text x="30" y="72" font-size="16" fill="#5E7488" text-anchor="start">容器生命周期与业务数据生命周期应分开管理</text>
+<rect x="30" y="110" width="280" height="180" rx="12" fill="#F3F7FA" stroke="#B7CBDC" stroke-width="2"/>
+<text x="170.0" y="144" font-size="21" fill="#243E56" text-anchor="middle" font-weight="700">MySQL 容器</text>
+<text x="170.0" y="177" font-size="17" fill="#243E56" text-anchor="middle">镜像层：程序与默认配置</text>
+<text x="170.0" y="205" font-size="17" fill="#243E56" text-anchor="middle">可写层：容器自身改动</text>
+<text x="170.0" y="233" font-size="17" fill="#243E56" text-anchor="middle">/var/lib/mysql 挂载点</text>
+<rect x="410" y="110" width="250" height="180" rx="12" fill="#F3F7FA" stroke="#B7CBDC" stroke-width="2"/>
+<text x="535.0" y="144" font-size="21" fill="#243E56" text-anchor="middle" font-weight="700">命名卷 mysql-data</text>
+<text x="535.0" y="177" font-size="17" fill="#243E56" text-anchor="middle">由 Docker 管理</text>
+<text x="535.0" y="205" font-size="17" fill="#243E56" text-anchor="middle">保存数据库文件</text>
+<text x="535.0" y="233" font-size="17" fill="#243E56" text-anchor="middle">删除卷会丢失其中数据</text>
+<rect x="760" y="110" width="210" height="180" rx="12" fill="#F3F7FA" stroke="#B7CBDC" stroke-width="2"/>
+<text x="865.0" y="144" font-size="21" fill="#243E56" text-anchor="middle" font-weight="700">主机 init 目录</text>
+<text x="865.0" y="177" font-size="17" fill="#243E56" text-anchor="middle">SQL 脚本副本</text>
+<text x="865.0" y="205" font-size="17" fill="#243E56" text-anchor="middle">只读绑定到容器</text>
+<polyline points="310,230 410,230" fill="none" stroke="#346E9D" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="360" y="210" font-size="16" fill="#346E9D" text-anchor="middle">读写数据</text>
+<polyline points="865,290 865,350 170,350 170,290" fill="none" stroke="#346E9D" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="535" y="335" font-size="16" fill="#346E9D" text-anchor="middle">bind mount → /docker-entrypoint-initdb.d</text>
+<text x="500" y="420" font-size="18" fill="#243E56" text-anchor="middle">初始化脚本只在新空数据目录初始化时执行；重启不自动重建数据库</text>
+</g></svg>

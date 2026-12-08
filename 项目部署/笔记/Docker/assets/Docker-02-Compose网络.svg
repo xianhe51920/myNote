@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" role="img" aria-labelledby="title desc">
+<title id="title">Compose 三服务：请求方向与内部地址</title><desc id="desc">对外发布 Nginx :80；内部使用服务名和容器端口通信</desc>
+<rect x="0" y="0" width="1000" height="470" fill="#E8EFF5"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#346E9D"/></marker></defs>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#243E56">
+<text x="30" y="47" font-size="27" fill="#243E56" text-anchor="start" font-weight="700">Compose 三服务：请求方向与内部地址</text>
+<text x="30" y="72" font-size="16" fill="#5E7488" text-anchor="start">对外发布 Nginx :80；内部使用服务名和容器端口通信</text>
+<rect x="30" y="140" width="200" height="140" rx="12" fill="#F3F7FA" stroke="#B7CBDC" stroke-width="2"/>
+<text x="130.0" y="174" font-size="21" fill="#243E56" text-anchor="middle" font-weight="700">浏览器 / 宿主机</text>
+<text x="130.0" y="207" font-size="17" fill="#243E56" text-anchor="middle">http://主机/api/emps</text>
+<rect x="340" y="120" width="220" height="160" rx="12" fill="#F3F7FA" stroke="#B7CBDC" stroke-width="2"/>
+<text x="450.0" y="154" font-size="21" fill="#243E56" text-anchor="middle" font-weight="700">nginx :80</text>
+<text x="450.0" y="187" font-size="17" fill="#243E56" text-anchor="middle">提供 dist 静态资源</text>
+<text x="450.0" y="215" font-size="17" fill="#243E56" text-anchor="middle">代理 /api/ → /</text>
+<rect x="690" y="120" width="280" height="160" rx="12" fill="#F3F7FA" stroke="#B7CBDC" stroke-width="2"/>
+<text x="830.0" y="154" font-size="21" fill="#243E56" text-anchor="middle" font-weight="700">tlias :8080</text>
+<text x="830.0" y="187" font-size="17" fill="#243E56" text-anchor="middle">Java 应用</text>
+<text x="830.0" y="215" font-size="17" fill="#243E56" text-anchor="middle">不使用 localhost 连数据库</text>
+<rect x="690" y="350" width="280" height="90" rx="12" fill="#F3F7FA" stroke="#B7CBDC" stroke-width="2"/>
+<text x="830.0" y="384" font-size="21" fill="#243E56" text-anchor="middle" font-weight="700">mysql :3306</text>
+<text x="830.0" y="417" font-size="17" fill="#243E56" text-anchor="middle">tlias 库 + mysql-data 卷</text>
+<polyline points="230,210 340,210" fill="none" stroke="#346E9D" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="285" y="190" font-size="16" fill="#346E9D" text-anchor="middle">80:80</text>
+<polyline points="560,190 690,190" fill="none" stroke="#346E9D" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="625" y="170" font-size="16" fill="#346E9D" text-anchor="middle">tlias:8080</text>
+<polyline points="830,280 830,350" fill="none" stroke="#346E9D" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="885" y="320" font-size="16" fill="#346E9D" text-anchor="middle">mysql:3306</text>
+<text x="300" y="370" font-size="20" fill="#243E56" text-anchor="middle" font-weight="700">内部网络 tlias-net</text>
+<text x="300" y="410" font-size="17" fill="#243E56" text-anchor="middle">容器内 localhost 只指自身</text>
+</g></svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" role="img" aria-labelledby="title desc">
+<title id="title">Linux 单机：静态页面、反向代理与应用</title><desc id="desc">本图 Nginx 与 Java 在同一主机，127.0.0.1 指这台 Linux 服务器</desc>
+<rect x="0" y="0" width="1000" height="470" fill="#E8EFF5"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#346E9D"/></marker></defs>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#243E56">
+<text x="30" y="47" font-size="27" fill="#243E56" text-anchor="start" font-weight="700">Linux 单机：静态页面、反向代理与应用</text>
+<text x="30" y="72" font-size="16" fill="#5E7488" text-anchor="start">本图 Nginx 与 Java 在同一主机，127.0.0.1 指这台 Linux 服务器</text>
+<rect x="30" y="150" width="220" height="140" rx="12" fill="#F3F7FA" stroke="#B7CBDC" stroke-width="2"/>
+<text x="140.0" y="184" font-size="21" fill="#243E56" text-anchor="middle" font-weight="700">浏览器</text>
+<text x="140.0" y="217" font-size="17" fill="#243E56" text-anchor="middle">访问服务器 :80</text>
+<text x="140.0" y="245" font-size="17" fill="#243E56" text-anchor="middle">请求页面与 /api</text>
+<rect x="370" y="110" width="250" height="190" rx="12" fill="#F3F7FA" stroke="#B7CBDC" stroke-width="2"/>
+<text x="495.0" y="144" font-size="21" fill="#243E56" text-anchor="middle" font-weight="700">Nginx :80</text>
+<text x="495.0" y="177" font-size="17" fill="#243E56" text-anchor="middle">html 中的 dist 产物</text>
+<text x="495.0" y="205" font-size="17" fill="#243E56" text-anchor="middle">/api/ → /</text>
+<text x="495.0" y="233" font-size="17" fill="#243E56" text-anchor="middle">History 回退 index.html</text>
+<rect x="750" y="110" width="220" height="130" rx="12" fill="#F3F7FA" stroke="#B7CBDC" stroke-width="2"/>
+<text x="860.0" y="144" font-size="21" fill="#243E56" text-anchor="middle" font-weight="700">Java :8080</text>
+<text x="860.0" y="177" font-size="17" fill="#243E56" text-anchor="middle">app.jar</text>
+<text x="860.0" y="205" font-size="17" fill="#243E56" text-anchor="middle">Controller / Service</text>
+<rect x="750" y="325" width="220" height="100" rx="12" fill="#F3F7FA" stroke="#B7CBDC" stroke-width="2"/>
+<text x="860.0" y="359" font-size="21" fill="#243E56" text-anchor="middle" font-weight="700">MySQL :3306</text>
+<text x="860.0" y="392" font-size="17" fill="#243E56" text-anchor="middle">持久化业务数据</text>
+<polyline points="250,210 370,210" fill="none" stroke="#346E9D" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="310" y="190" font-size="16" fill="#346E9D" text-anchor="middle">HTTP</text>
+<polyline points="620,175 750,175" fill="none" stroke="#346E9D" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="685" y="155" font-size="16" fill="#346E9D" text-anchor="middle">转发 API</text>
+<polyline points="860,240 860,325" fill="none" stroke="#346E9D" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="885" y="287" font-size="16" fill="#346E9D" text-anchor="middle">SQL</text>
+<text x="345" y="400" font-size="17" fill="#243E56" text-anchor="middle">配置、日志、jar 分别维护</text>
+</g></svg>

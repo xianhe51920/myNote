@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" role="img" aria-labelledby="title desc">
+<title id="title">Spring AOP：代理组织增强与业务调用</title><desc id="desc">一般只有经过 Spring 代理的调用才会触发匹配的通知</desc>
+<rect x="0" y="0" width="1000" height="470" fill="#E8EFF5"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#346E9D"/></marker></defs>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#243E56">
+<text x="30" y="47" font-size="27" fill="#243E56" text-anchor="start" font-weight="700">Spring AOP：代理组织增强与业务调用</text>
+<text x="30" y="72" font-size="16" fill="#5E7488" text-anchor="start">一般只有经过 Spring 代理的调用才会触发匹配的通知</text>
+<rect x="30" y="130" width="220" height="130" rx="12" fill="#F3F7FA" stroke="#B7CBDC" stroke-width="2"/>
+<text x="140.0" y="164" font-size="21" fill="#243E56" text-anchor="middle" font-weight="700">调用者</text>
+<text x="140.0" y="197" font-size="17" fill="#243E56" text-anchor="middle">持有 Spring 注入对象</text>
+<rect x="370" y="110" width="260" height="170" rx="12" fill="#F3F7FA" stroke="#B7CBDC" stroke-width="2"/>
+<text x="500.0" y="144" font-size="21" fill="#243E56" text-anchor="middle" font-weight="700">代理 / 切面</text>
+<text x="500.0" y="177" font-size="17" fill="#243E56" text-anchor="middle">前置增强</text>
+<text x="500.0" y="205" font-size="17" fill="#243E56" text-anchor="middle">proceed → 目标 → 后置</text>
+<rect x="750" y="130" width="220" height="130" rx="12" fill="#F3F7FA" stroke="#B7CBDC" stroke-width="2"/>
+<text x="860.0" y="164" font-size="21" fill="#243E56" text-anchor="middle" font-weight="700">目标对象</text>
+<text x="860.0" y="197" font-size="17" fill="#243E56" text-anchor="middle">业务方法执行</text>
+<polyline points="250,180 370,180" fill="none" stroke="#346E9D" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="310" y="160" font-size="16" fill="#346E9D" text-anchor="middle">调用代理</text>
+<polyline points="630,180 750,180" fill="none" stroke="#346E9D" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="690" y="160" font-size="16" fill="#346E9D" text-anchor="middle">调用目标</text>
+<polyline points="750,240 680,240 680,330 500,330 500,280" fill="none" stroke="#346E9D" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="805" y="316" font-size="16" fill="#346E9D" text-anchor="middle">结果 / 异常返回</text>
+<text x="500" y="410" font-size="18" fill="#243E56" text-anchor="middle">同一对象的 this 调用通常绕过代理；环绕通知应保留结果与异常语义</text>
+</g></svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" role="img" aria-labelledby="title desc">
+<title id="title">Vue 工程从入口挂载到组件树</title><desc id="desc">构建工具处理模块与资源；浏览器执行最终脚本并渲染页面</desc>
+<rect x="0" y="0" width="1000" height="470" fill="#E8EFF5"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#346E9D"/></marker></defs>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#243E56">
+<text x="30" y="47" font-size="27" fill="#243E56" text-anchor="start" font-weight="700">Vue 工程从入口挂载到组件树</text>
+<text x="30" y="72" font-size="16" fill="#5E7488" text-anchor="start">构建工具处理模块与资源；浏览器执行最终脚本并渲染页面</text>
+<rect x="30" y="120" width="220" height="145" rx="12" fill="#F3F7FA" stroke="#B7CBDC" stroke-width="2"/>
+<text x="140.0" y="154" font-size="21" fill="#243E56" text-anchor="middle" font-weight="700">index.html</text>
+<text x="140.0" y="187" font-size="17" fill="#243E56" text-anchor="middle">#app 挂载容器</text>
+<text x="140.0" y="215" font-size="17" fill="#243E56" text-anchor="middle">模块脚本入口</text>
+<rect x="390" y="120" width="220" height="145" rx="12" fill="#F3F7FA" stroke="#B7CBDC" stroke-width="2"/>
+<text x="500.0" y="154" font-size="21" fill="#243E56" text-anchor="middle" font-weight="700">main.js</text>
+<text x="500.0" y="187" font-size="17" fill="#243E56" text-anchor="middle">createApp(App)</text>
+<text x="500.0" y="215" font-size="17" fill="#243E56" text-anchor="middle">use 插件 → mount</text>
+<rect x="750" y="120" width="220" height="145" rx="12" fill="#F3F7FA" stroke="#B7CBDC" stroke-width="2"/>
+<text x="860.0" y="154" font-size="21" fill="#243E56" text-anchor="middle" font-weight="700">App.vue</text>
+<text x="860.0" y="187" font-size="17" fill="#243E56" text-anchor="middle">script / template</text>
+<text x="860.0" y="215" font-size="17" fill="#243E56" text-anchor="middle">style scoped</text>
+<polyline points="250,190 390,190" fill="none" stroke="#346E9D" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="320" y="170" font-size="16" fill="#346E9D" text-anchor="middle">加载入口</text>
+<polyline points="610,190 750,190" fill="none" stroke="#346E9D" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="680" y="170" font-size="16" fill="#346E9D" text-anchor="middle">根组件</text>
+<rect x="390" y="340" width="220" height="90" rx="12" fill="#F3F7FA" stroke="#B7CBDC" stroke-width="2"/>
+<text x="500.0" y="374" font-size="21" fill="#243E56" text-anchor="middle" font-weight="700">子组件 / 路由页</text>
+<text x="500.0" y="407" font-size="17" fill="#243E56" text-anchor="middle">状态改变 → 视图更新</text>
+<polyline points="860,265 860,385 610,385" fill="none" stroke="#346E9D" stroke-width="2.5" marker-end="url(#arrow)"/>
+</g></svg>

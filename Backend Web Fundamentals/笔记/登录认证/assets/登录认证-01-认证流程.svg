@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" role="img" aria-labelledby="title desc">
+<title id="title">登录与后续请求认证</title><desc id="desc">登录核验凭据并签发令牌；后续每次请求仍需认证</desc>
+<rect x="0" y="0" width="1000" height="470" fill="#E8EFF5"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#346E9D"/></marker></defs>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#243E56">
+<text x="30" y="47" font-size="27" fill="#243E56" text-anchor="start" font-weight="700">登录与后续请求认证</text>
+<text x="30" y="72" font-size="16" fill="#5E7488" text-anchor="start">登录核验凭据并签发令牌；后续每次请求仍需认证</text>
+<rect x="30" y="120" width="240" height="150" rx="12" fill="#F3F7FA" stroke="#B7CBDC" stroke-width="2"/>
+<text x="150.0" y="154" font-size="21" fill="#243E56" text-anchor="middle" font-weight="700">浏览器</text>
+<text x="150.0" y="187" font-size="17" fill="#243E56" text-anchor="middle">1. 提交用户名与密码</text>
+<text x="150.0" y="215" font-size="17" fill="#243E56" text-anchor="middle">3. 保存返回的 token</text>
+<rect x="380" y="120" width="240" height="150" rx="12" fill="#F3F7FA" stroke="#B7CBDC" stroke-width="2"/>
+<text x="500.0" y="154" font-size="21" fill="#243E56" text-anchor="middle" font-weight="700">登录接口 /login</text>
+<text x="500.0" y="187" font-size="17" fill="#243E56" text-anchor="middle">2. 查询并核对账号</text>
+<text x="500.0" y="215" font-size="17" fill="#243E56" text-anchor="middle">签发有有效期的 JWT</text>
+<rect x="730" y="120" width="240" height="150" rx="12" fill="#F3F7FA" stroke="#B7CBDC" stroke-width="2"/>
+<text x="850.0" y="154" font-size="21" fill="#243E56" text-anchor="middle" font-weight="700">受保护 API</text>
+<text x="850.0" y="187" font-size="17" fill="#243E56" text-anchor="middle">5. 校验 token</text>
+<text x="850.0" y="215" font-size="17" fill="#243E56" text-anchor="middle">通过后执行控制器</text>
+<polyline points="270,157 380,157" fill="none" stroke="#346E9D" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="325" y="140" font-size="16" fill="#346E9D" text-anchor="middle">POST /login</text>
+<polyline points="380,235 270,235" fill="none" stroke="#346E9D" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="325" y="220" font-size="16" fill="#346E9D" text-anchor="middle">返回 token</text>
+<polyline points="150,270 150,335 850,335 850,270" fill="none" stroke="#346E9D" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="500" y="320" font-size="16" fill="#346E9D" text-anchor="middle">4. 后续请求携带 token 请求头</text>
+<text x="500" y="410" font-size="18" fill="#243E56" text-anchor="middle">缺失 / 过期 / 签名无效 → HTTP 401；身份认证后仍需判断操作权限</text>
+</g></svg>

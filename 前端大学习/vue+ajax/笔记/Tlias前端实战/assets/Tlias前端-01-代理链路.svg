@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" role="img" aria-labelledby="title desc">
+<title id="title">同一个 /api：开发和上线走不同代理</title><desc id="desc">Axios 使用相对路径；两种代理都将 /api/emps 转到后端 /emps</desc>
+<rect x="0" y="0" width="1000" height="470" fill="#E8EFF5"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#346E9D"/></marker></defs>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#243E56">
+<text x="30" y="47" font-size="27" fill="#243E56" text-anchor="start" font-weight="700">同一个 /api：开发和上线走不同代理</text>
+<text x="30" y="72" font-size="16" fill="#5E7488" text-anchor="start">Axios 使用相对路径；两种代理都将 /api/emps 转到后端 /emps</text>
+<rect x="30" y="150" width="240" height="140" rx="12" fill="#F3F7FA" stroke="#B7CBDC" stroke-width="2"/>
+<text x="150.0" y="184" font-size="21" fill="#243E56" text-anchor="middle" font-weight="700">浏览器</text>
+<text x="150.0" y="217" font-size="17" fill="#243E56" text-anchor="middle">请求 /api/emps</text>
+<text x="150.0" y="245" font-size="17" fill="#243E56" text-anchor="middle">携带 token 请求头</text>
+<rect x="405" y="110" width="240" height="110" rx="12" fill="#F3F7FA" stroke="#B7CBDC" stroke-width="2"/>
+<text x="525.0" y="144" font-size="21" fill="#243E56" text-anchor="middle" font-weight="700">开发：Vite proxy</text>
+<text x="525.0" y="177" font-size="17" fill="#243E56" text-anchor="middle">开发服务器转发</text>
+<rect x="405" y="290" width="240" height="110" rx="12" fill="#F3F7FA" stroke="#B7CBDC" stroke-width="2"/>
+<text x="525.0" y="324" font-size="21" fill="#243E56" text-anchor="middle" font-weight="700">上线：Nginx</text>
+<text x="525.0" y="357" font-size="17" fill="#243E56" text-anchor="middle">dist 静态资源 + 代理</text>
+<rect x="770" y="150" width="200" height="140" rx="12" fill="#F3F7FA" stroke="#B7CBDC" stroke-width="2"/>
+<text x="870.0" y="184" font-size="21" fill="#243E56" text-anchor="middle" font-weight="700">后端 /emps</text>
+<text x="870.0" y="217" font-size="17" fill="#243E56" text-anchor="middle">认证 → 业务 → DB</text>
+<polyline points="270,185 330,185 330,165 405,165" fill="none" stroke="#346E9D" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="270,255 330,255 330,345 405,345" fill="none" stroke="#346E9D" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="645,165 710,165 710,185 770,185" fill="none" stroke="#346E9D" stroke-width="2.5" marker-end="url(#arrow)"/>
+<polyline points="645,345 710,345 710,255 770,255" fill="none" stroke="#346E9D" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="500" y="445" font-size="18" fill="#243E56" text-anchor="middle">Vite 开发代理不会自动写入 dist；上线需另行配置 Nginx</text>
+</g></svg>
