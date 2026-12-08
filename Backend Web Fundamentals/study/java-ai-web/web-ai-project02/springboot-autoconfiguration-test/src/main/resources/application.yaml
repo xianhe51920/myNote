@@ -23,8 +23,3 @@ aliyun:
     endpoint: https://oss-cn-chengdu.aliyuncs.com
     bucketName: fairycrane-java-oss-learn
     region: cn-chengdu
-
-
-
-
-
