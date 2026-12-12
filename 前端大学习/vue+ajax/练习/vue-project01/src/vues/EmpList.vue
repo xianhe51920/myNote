@@ -56,7 +56,7 @@
     <tr v-for="(user, index) in userList" :key="user.id">
       <td>{{index + 1}}</td>
       <td>{{user.name}}</td>
-      <td> <img :src="user.image"> </td>
+      <td> <img :src="user.image"></td>
       <td>
         <span v-if="user.gender == 1">男</span>
         <span v-else-if="user.gender == 2">女</span>
